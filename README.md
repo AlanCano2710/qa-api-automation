@@ -25,6 +25,8 @@ pip install -r requirements.txt
 - `API_BASE_URL` — API root (default: `https://httpbin.org` for the sample tests)
 - `API_TIMEOUT_S` — request timeout in seconds (default: `30`)
 
+Note: `reqres.in` tests use public endpoints only and will be skipped if the upstream blocks requests in your network (e.g., Cloudflare `403`).
+
 ## Run tests
 
 ```bash
