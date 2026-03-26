@@ -1,0 +1,6 @@
+# Runtime
+requests>=2.31.0,<3
+
+# Test runner & plugins
+pytest>=8.0.0,<9
+pytest-html>=4.1.0
