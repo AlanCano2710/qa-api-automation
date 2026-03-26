@@ -1,0 +1,10 @@
+{
+  "params": {
+    "q": "pytest"
+  },
+  "expected": {
+    "status_code": 200,
+    "args_q": "pytest"
+  }
+}
+

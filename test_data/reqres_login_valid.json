@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "email": "eve.holt@reqres.in",
+    "password": "cityslicka"
+  },
+  "expected": {
+    "status_code": 200,
+    "token_present": true
+  }
+}
+

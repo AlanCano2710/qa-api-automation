@@ -1,0 +1,12 @@
+{
+  "payload": {
+    "email": "peter@klaven",
+    "password": "wrong"
+  },
+  "expected": {
+    "status_code": 400,
+    "error_field": "error",
+    "error_non_empty": true
+  }
+}
+

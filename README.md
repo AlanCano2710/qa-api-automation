@@ -9,6 +9,7 @@ Python API test suite using **pytest** and **requests**, with a small client lay
 | `api/` | HTTP clients (thin wrappers, one module per service or resource group) |
 | `utils/` | Config, helpers, shared assertions |
 | `tests/` | Test modules and `conftest.py` fixtures |
+| `test_data/` | JSON request inputs and expected values for tests |
 
 ## Setup
 

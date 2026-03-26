@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "name": "automation",
+    "role": "qa"
+  },
+  "expected": {
+    "status_code": 200
+  }
+}
+
